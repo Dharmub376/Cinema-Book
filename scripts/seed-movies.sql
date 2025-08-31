@@ -1,0 +1,51 @@
+-- This is a reference SQL structure for the MongoDB collections
+-- MongoDB collections will be created automatically when first document is inserted
+
+-- Users Collection Structure
+-- {
+--   _id: ObjectId,
+--   name: string,
+--   email: string,
+--   password: string (hashed),
+--   role: 'user' | 'admin',
+--   createdAt: Date,
+--   updatedAt: Date
+-- }
+
+-- Movies Collection Structure  
+-- {
+--   _id: ObjectId,
+--   title: string,
+--   posterUrl: string,
+--   genre: string[],
+--   description: string,
+--   duration: number,
+--   rating: string,
+--   showtimes: [{
+--     time: string,
+--     date: string,
+--     availableSeats: number,
+--     totalSeats: number,
+--     price: number
+--   }],
+--   createdAt: Date,
+--   updatedAt: Date
+-- }
+
+-- Bookings Collection Structure
+-- {
+--   _id: ObjectId,
+--   userId: ObjectId,
+--   movieId: ObjectId,
+--   showtime: {
+--     date: string,
+--     time: string
+--   },
+--   seats: [{
+--     row: string,
+--     number: number
+--   }],
+--   totalPrice: number,
+--   bookingDate: Date,
+--   status: 'confirmed' | 'cancelled'
+-- }
